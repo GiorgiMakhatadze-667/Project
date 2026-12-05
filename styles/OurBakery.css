@@ -1,0 +1,398 @@
+.iHeader {
+    width: 100%;
+    /* height: 140px; */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border: none;
+    display: block;
+}
+
+.iFooter{width: 100%;
+height: 550px;}
+
+
+@font-face {
+    font-family: roboto;
+    src: url(../fonts/static/Roboto-Light.ttf);
+}
+
+@font-face {
+    font-family: italicc;
+    src: url(../fonts/static/PlayfairDisplay-Italic.ttf);
+}
+
+@font-face {
+    font-family: Mont;
+    src: url(../fonts/Montserrat-VariableFont_wght.ttf);
+}
+
+.Sbkg{
+        height: 584px;
+}
+
+.SbkgI{background-image: url(../images/CupParty+.avif);
+width: 100%;
+height: 80vh;
+margin-bottom: 50px;}
+
+
+.CTDbkgB{width: 100%;
+height: 100%;
+border: 2px solid #ff8c00;
+border-color: #ff8c00;
+background-color: white;
+color: #ff8c00;
+transition: background-color 0.5s ease;
+box-shadow: none;
+border-radius: 15px;} 
+
+
+.Tbkg{font-size: 50px;
+font-weight: 500;
+margin-bottom: 80px;
+font-family: italicc;
+color: #ff8c00;}
+
+.Dbkg{margin-bottom: 50px;
+width: 335px;
+font-family: Mont;
+line-height: normal;
+font-weight: 450;
+color: #ff8c00;}
+
+
+.Bbkg{width: 150px;
+height: 50px;
+margin-top: 30px;}
+
+.CTDbkgB:hover{color: white;
+background-color: #ff8c00;
+cursor: pointer;
+}
+
+
+.Cdivbkg{width: 450px;
+height: 500px;
+position: relative;
+bottom: 100%;
+background: white;
+border-radius: 10px;
+padding: 35px;
+margin-left: 100px;}
+
+
+
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  background: white;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  padding: 10px 0;
+}
+
+.marquee-text {
+  display: inline-block;
+  font-family: Mont;
+  font-size: 32px;
+  animation: move 15s linear infinite;
+}
+
+.marquee:hover .marquee-text {
+  animation-play-state: paused;
+  cursor: default;
+}
+
+@keyframes move {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+
+
+.story {
+  background: #ff8c00;
+  padding: 60px 57px;
+  font-family: Mont ;
+}
+
+.story-title {
+  font-size: 56px;
+  font-weight: 400;
+  margin: 0 0 50px 0;
+  font-family: italicc;
+}
+
+.story-row {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  justify-content: space-between;
+}
+
+.story-img {
+  width: 570px;
+  max-width: 100%;
+  height: 405px;
+  object-fit: cover;      /* ფოტო არ დაიჭიმება */
+  border-radius: 14px;
+}
+
+.story-text {
+  max-width: 380px;
+  margin-right: 15%;
+}
+
+.story-text p {
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 0 0 40px 0;
+}
+
+.story-btn {
+  display: inline-block;
+  background: #ff8c00;
+  color: white;
+  border: none;
+  border: 2px solid white;
+  text-decoration: none;
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+
+.story-btn {
+  position: relative;
+  display: inline-block;
+  padding: 14px 20px;
+  border: 2px solid white;
+  border-radius: 12px;
+  color: white;
+  text-decoration: none;
+  overflow: hidden;
+  z-index: 1;
+  transition: color 0.4s, transform 0.3s;
+}
+
+.story-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: white;
+  transform: translateX(-101%);
+  transition: transform 0.4s;
+  z-index: -1;
+}
+
+.story-btn:hover {
+  color: #ff8a00;
+  transform: translateY(-3px);
+}
+
+.story-btn:hover::before {
+  transform: translateX(0);
+}
+
+
+
+
+
+
+.gallery {
+  background: #f99bdb;
+  padding: 40px 20px 80px;
+  text-align: center;
+}
+
+.gallery-title {
+  font-size: 56px;
+  font-weight: 400;
+  margin: 0 0 80px 0;
+  font-family: italicc;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 80px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery-item {
+  max-width: 320px;
+  margin: 0 auto;
+  font-family: Mont;
+}
+
+h3{font-family: italicc;}
+
+.gallery-item h3 {
+  font-size: 18px;
+  font-weight: 400;
+  margin: 0 0 30px 0;
+}
+
+.gallery-item p {
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+
+.gallery-item {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* ყველა ბლოკი ერთად რომ არ მოძრაობდეს */
+.gallery-item:nth-child(2) { animation-delay: 0.5s; }
+.gallery-item:nth-child(3) { animation-delay: 1s; }
+.gallery-item:nth-child(4) { animation-delay: 1.5s; }
+.gallery-item:nth-child(5) { animation-delay: 2s; }
+.gallery-item:nth-child(6) { animation-delay: 2.5s; }
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+
+/* დიდი ეკრანები: 901px-დან 1950-მდე და მეტი */
+@media (min-width: 901px) {
+  .SbkgI {
+    display: block;
+    height: 555px;       /* 80vh-ის მაგივრად ფიქსირებული */
+    object-fit: cover;   /* ფოტო არ დაიჭიმება */
+  }
+}
+
+/* 1200px-მდე */
+@media (max-width: 1200px) {
+  .Cdivbkg {
+    width: 400px;
+    margin-left: 40px;
+  }
+
+  .story {
+    padding: 50px 40px;
+  }
+
+  .story-img {
+    width: 50%;
+    height: 350px;
+  }
+
+  .story-text {
+    margin-right: 0;
+  }
+}
+
+/* 900px-მდე */
+@media (max-width: 900px) {
+  .Sbkg {
+    height: auto;
+  }
+
+  .SbkgI {
+    height: 250px;
+    margin-bottom: 0;
+    object-fit: cover;
+  }
+
+  /* ბლოკი ფოტოს ქვემოთ ჩამოდის */
+  .Cdivbkg {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+    border-radius: 0;
+    padding: 30px 20px;
+  }
+
+  .Tbkg {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+
+  .Dbkg {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .Bbkg {
+    margin-top: 0;
+  }
+
+  .story {
+    padding: 40px 30px;
+  }
+
+  .story-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .story-img {
+    width: 100%;
+    height: 300px;
+  }
+
+  .story-text {
+    max-width: 100%;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px 30px;
+  }
+}
+
+/* 600px-მდე */
+@media (max-width: 600px) {
+  .marquee-text {
+    font-size: 20px;
+  }
+
+  .story {
+    padding: 40px 20px;
+  }
+
+  .story-title,
+  .gallery-title {
+    font-size: 36px;
+    margin-bottom: 30px;
+  }
+
+  .story-img {
+    height: 220px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+/* 400px-მდე */
+@media (max-width: 400px) {
+  .Tbkg {
+    font-size: 28px;
+  }
+
+  .story-title,
+  .gallery-title {
+    font-size: 30px;
+  }
+}

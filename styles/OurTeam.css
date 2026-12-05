@@ -1,0 +1,149 @@
+.iHeader {
+    width: 100%;
+    /* height: 140px; */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border: none;
+    display: block;
+}
+
+.iFooter{width: 100%;
+height: 550px;}
+
+
+@font-face {
+    font-family: roboto;
+    src: url(../fonts/static/Roboto-Light.ttf);
+}
+
+@font-face {
+    font-family: italicc;
+    src: url(../fonts/static/PlayfairDisplay-Italic.ttf);
+}
+
+@font-face {
+    font-family: Mont;
+    src: url(../fonts/Montserrat-VariableFont_wght.ttf);
+}
+
+
+.team {
+  background: #f99bdb;
+  padding: 60px 70px 70px;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.team-title {
+  font-size: 56px;
+  font-weight: 400;
+  margin: 0 0 25px 0;
+}
+
+.team-subtitle {
+  font-size: 18px;
+  margin: 0 0 50px 0;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+}
+
+.team-member img {
+  width: 195px;
+  max-width: 100%;
+  height: 270px;
+  object-fit: cover;      /* ფოტო არ დაიჭიმება */
+  border-radius: 20px;
+  display: block;
+  margin: 0 auto 40px;
+}
+
+.team-name {
+  font-size: 16px;
+  margin: 0 0 12px 0;
+}
+
+.team-role {
+  font-size: 20px;
+  margin: 0;
+}
+
+
+
+/* სათაური და ქვესათაური ზემოდან ჩამოდის */
+.team-title,
+.team-subtitle {
+  animation: dropIn 0.8s ease both;
+}
+
+.team-subtitle {
+  animation-delay: 0.2s;
+}
+
+/* წევრები ამოდის, მერე მუდმივად ლივლივებს */
+.team-member {
+  animation:
+    rise 0.8s ease both,
+    float 3s ease-in-out 1.5s infinite;
+}
+
+.team-member:nth-child(1) { animation-delay: 0.3s, 1.5s; }
+.team-member:nth-child(2) { animation-delay: 0.5s, 1.8s; }
+.team-member:nth-child(3) { animation-delay: 0.7s, 2.1s; }
+.team-member:nth-child(4) { animation-delay: 0.9s, 2.4s; }
+.team-member:nth-child(5) { animation-delay: 1.1s, 2.7s; }
+
+@keyframes dropIn {
+  from { opacity: 0; transform: translateY(-30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(50px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-30px); }
+}
+
+
+
+/* 1200px-მდე: 3 სვეტი */
+@media (max-width: 1200px) {
+  .team {
+    padding: 50px 40px;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px 30px;
+  }
+}
+
+/* 700px-მდე: 2 სვეტი */
+@media (max-width: 700px) {
+  .team {
+    padding: 40px 20px;
+  }
+
+  .team-title {
+    font-size: 36px;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 400px-მდე: 1 სვეტი */
+@media (max-width: 400px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
