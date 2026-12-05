@@ -1,6 +1,5 @@
 .iHeader {
     width: 100%;
-    /* height: 140px; */
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -164,7 +163,6 @@ height: 550px;}
   color: #ff8a00;
 }
 
-/* პლანშეტი და ტელეფონი */
 @media (max-width: 900px) {
   .booking-row {
     flex-direction: column;

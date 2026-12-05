@@ -48,11 +48,7 @@ margin-bottom: 130px;}
 height: 180px;}
 
 
-/* .karuself:hover{
-transform: translateY(-6px);
-box-shadow: 0 12px 24px black;
-filter: brightness(80%);
-} ///////////////////////////////////////////////////////////////////////////////////////////////////////*/
+
  .mainkarusel > div {
   animation: float 3s ease-in-out infinite;
 }
@@ -118,7 +114,6 @@ line-height: 1.5;}
 .minidivHsvg{font-family: roboto;
     display: flex;
     justify-self: center;
-    /* width: 20px; */
     margin-bottom: 30px;
     
 }
@@ -265,7 +260,6 @@ flex-direction: row;
 justify-content: space-between;
 align-items: center;
 gap: 5px;
-/* width: 90%; */
 }
 .numero{font-size: 12px;
 font-weight: 400;
@@ -282,7 +276,6 @@ display: flex;
 padding-top: 10px;
 justify-self: center;
 align-self: center;
-/* margin-left: 400px; */
 }
 
 .hrftw{width: 90%;
@@ -311,15 +304,10 @@ font-family: italicc;
 margin-bottom: 50px;}
 
 
-/* .TextAbt{display: flex;
-flex-direction: row;
-} */
-
 .Abtimg{display: inline;}
 
 .AboutTIO{display: flex;
 flex-direction: row;
-/* justify-content: space-around; */
 margin-left: 10%;
 gap: 7%;}
 
@@ -362,10 +350,6 @@ width: 29%;
 display: flex;
 align-self: center;}
 
-
-/* .mrsimg{
-width: 650px;
-height: 530px;} */
 
 .hrftw2{
 width: 90%;

@@ -1,6 +1,5 @@
 .iHeader {
     width: 100%;
-    /* height: 140px; */
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -140,7 +139,7 @@ margin-left: 100px;}
   width: 570px;
   max-width: 100%;
   height: 405px;
-  object-fit: cover;      /* ფოტო არ დაიჭიმება */
+  object-fit: cover;
   border-radius: 14px;
 }
 
@@ -251,7 +250,6 @@ h3{font-family: italicc;}
   animation: float 3s ease-in-out infinite;
 }
 
-/* ყველა ბლოკი ერთად რომ არ მოძრაობდეს */
 .gallery-item:nth-child(2) { animation-delay: 0.5s; }
 .gallery-item:nth-child(3) { animation-delay: 1s; }
 .gallery-item:nth-child(4) { animation-delay: 1.5s; }
@@ -268,16 +266,14 @@ h3{font-family: italicc;}
 }
 
 
-/* დიდი ეკრანები: 901px-დან 1950-მდე და მეტი */
 @media (min-width: 901px) {
   .SbkgI {
     display: block;
-    height: 555px;       /* 80vh-ის მაგივრად ფიქსირებული */
-    object-fit: cover;   /* ფოტო არ დაიჭიმება */
+    height: 555px;
+    object-fit: cover;
   }
 }
 
-/* 1200px-მდე */
 @media (max-width: 1200px) {
   .Cdivbkg {
     width: 400px;
@@ -298,7 +294,6 @@ h3{font-family: italicc;}
   }
 }
 
-/* 900px-მდე */
 @media (max-width: 900px) {
   .Sbkg {
     height: auto;
@@ -310,7 +305,6 @@ h3{font-family: italicc;}
     object-fit: cover;
   }
 
-  /* ბლოკი ფოტოს ქვემოთ ჩამოდის */
   .Cdivbkg {
     position: static;
     width: 100%;
@@ -359,7 +353,6 @@ h3{font-family: italicc;}
   }
 }
 
-/* 600px-მდე */
 @media (max-width: 600px) {
   .marquee-text {
     font-size: 20px;
@@ -385,7 +378,6 @@ h3{font-family: italicc;}
   }
 }
 
-/* 400px-მდე */
 @media (max-width: 400px) {
   .Tbkg {
     font-size: 28px;
